@@ -252,7 +252,7 @@ a {
   width: 100%;
   height: auto;
   flex-grow: 4;
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .project-card__centered {
@@ -282,6 +282,7 @@ a {
 .project-card__image--1 {
   max-width: 30rem;
   max-height: 30rem;
+  transform: translateY(70px) scale(1.5);
 }
 
 /* ============================================================
